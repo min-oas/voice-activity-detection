@@ -1,0 +1,26 @@
+# ── Dataset — not redistributed here ─────────────────────────────────────
+*.wav
+*.flac
+train/
+test/
+transcriptions/
+SpAuPr-Project*/
+
+# ── Python ───────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ── Secrets ──────────────────────────────────────────────────────────────
+.env
+*.key
+
+# ── Editors and OS ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
